@@ -6,6 +6,18 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 
 ---
 
+## Chọn nhanh Cheat Sheet theo tình huống
+
+```mermaid
+flowchart TD
+  Q{"Bạn đang xử lý việc gì?"}
+  Q -->|"Query chậm / Lock / Bloat"| PG["01. PostgreSQL Queries & 06. SQL Anti-patterns"]
+  Q -->|"Timeout / API 4xx-5xx"| HTTP["02. HTTP Status & Timeouts"]
+  Q -->|"Redis memory / Hot key"| RD["03. Redis Production Checklist"]
+  Q -->|"Deploy dính 502 / 504"| K8S["04. K8s Graceful Shutdown"]
+  Q -->|"Review Pull Request"| CR["05. Code Review Intent"]
+```
+
 ## Danh mục `6` Cheat Sheets
 
 | # | Chủ đề | Dùng khi nào |
