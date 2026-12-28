@@ -106,4 +106,7 @@ LIMIT 15;
 
 ---
 
-Đào sâu cơ chế: [`database-internals`](https://github.com/techcraft-official/database-internals) · [Database Internals — Dev Insider](https://www.patreon.com/collection/2115129?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Cheat sheet này tập trung vào các câu SQL chỉ đọc lúc cần kiểm tra nhanh; bản chuyên sâu giải thích bản chất từng bộ đếm hệ thống và cách ra quyết định tối ưu có căn cứ.
+> - **Đọc chuyên sâu:** [Database Optimization (Dev Insider · mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
+> - **Tài liệu liên quan trên GitHub:** [`database-internals`](https://github.com/techcraft-official/database-internals)

@@ -21,11 +21,10 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 
 ## Liên kết hệ sinh thái TechCraft
 
-- **Lộ trình học:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)
-- **Đào sâu Database:** [`database-internals`](https://github.com/techcraft-official/database-internals)
-- **Sơ đồ kiến trúc:** [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized)
-- **Xử lý sự cố:** [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook)
-- **Pattern phân tán:** [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)
-- **TechCraft Dev Insider (5 phần mở miễn phí):** [patreon.com/cw/techcraft_official](https://www.patreon.com/cw/techcraft_official?source=github)
+> *Cheat sheet giúp tra cứu nhanh khi review PR hoặc trực Production. Để hiểu rõ cơ chế phía sau từng tham số, câu query và quyết định vận hành:*
+
+- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github) · [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129?view=expanded&source=github) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584?view=expanded&source=github)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)
 
 Giấy phép: [MIT](./LICENSE)

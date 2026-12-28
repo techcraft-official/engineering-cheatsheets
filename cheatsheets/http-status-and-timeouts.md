@@ -38,4 +38,7 @@ Nếu LB giữ kết nối rảnh `60s` mà Node.js tự đóng ở giây thứ 
 
 ---
 
-Xem thêm: [`system-design-visualized/04-load-balancer-api-gateway-cdn.md`](https://github.com/techcraft-official/system-design-visualized/blob/main/diagrams/04-load-balancer-api-gateway-cdn.md) · [TechCraft Dev Insider](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng trên chuẩn hóa mã trạng thái và timeout rút gọn; nội dung chuyên sâu đi kỹ vào hợp đồng API idempotent, retryability và phân bổ deadline xuyên suốt chuỗi microservice.
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789?view=expanded&source=github)
+> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://www.udemy.com/course/backend-engineering-hieu-sau-server-api-chuan-production/?couponCode=TECHCRAFT_BE_DEC13)
+> - **Tài liệu liên quan trên GitHub:** [`system-design-visualized/04-load-balancer-api-gateway-cdn.md`](https://github.com/techcraft-official/system-design-visualized/blob/main/diagrams/04-load-balancer-api-gateway-cdn.md)
