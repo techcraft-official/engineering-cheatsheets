@@ -6,6 +6,9 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 
 ---
 
+> **Dùng câu truy vấn nào để tìm transaction đang giữ lock?**
+> [Đọc ví dụ miễn phí](./cheatsheets/postgresql-production-queries.md) · [Học tiếp với Database Optimization trên Dev Insider](https://www.patreon.com/collection/2555584)
+
 ## Chọn nhanh Cheat Sheet theo tình huống
 
 ```mermaid
@@ -36,7 +39,7 @@ flowchart TD
 > *Cheat sheet giúp tra cứu nhanh khi review PR hoặc trực Production. Để hiểu rõ cơ chế phía sau từng tham số, câu query và quyết định vận hành:*
 
 - **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789) · [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy (đang có ưu đãi):** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)
 
 Giấy phép: [MIT](./LICENSE)
