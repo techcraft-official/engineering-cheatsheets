@@ -108,5 +108,5 @@ LIMIT 15;
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Cheat sheet này tập trung vào các câu SQL chỉ đọc lúc cần kiểm tra nhanh; bản chuyên sâu giải thích bản chất từng bộ đếm hệ thống và cách ra quyết định tối ưu có căn cứ.
 > - **Đọc chuyên sâu:** [Database Optimization (Dev Insider · mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584)
-> - **Học qua lộ trình video thực chiến:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy) *(đang có ưu đãi)*
+> - **Xem giáo trình và học phí:** [Database Internals (Udemy · xem trước P01 & P02)](https://dub.sh/database-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`database-internals`](https://github.com/techcraft-official/database-internals)

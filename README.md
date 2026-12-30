@@ -10,6 +10,8 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 > [Đọc ví dụ miễn phí](./cheatsheets/postgresql-production-queries.md) · [Học tiếp với Database Optimization trên Dev Insider](https://www.patreon.com/collection/2555584)
 >
 > [Bài tập trên TechCraft Hub · Diễn tập khôi phục PostgreSQL](https://techcraft-official.github.io/awesome-engineering/repo/awesome-postgres/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
+>
+> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
 ## Chọn nhanh Cheat Sheet theo tình huống
 

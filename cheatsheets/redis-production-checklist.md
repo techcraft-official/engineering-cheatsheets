@@ -39,5 +39,5 @@ Ví dụ: prod:catalog:t102:product:9941:v2
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Checklist này giúp rà nhanh rủi ro vận hành Redis; bản đầy đủ phân tích sâu memory fragmentation, hot key isolation, failover consistency và chiến lược phục hồi cache lạnh.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
-> - **Học qua lộ trình video thực chiến:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy) *(đang có ưu đãi)*
+> - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [Playbook 02 — Cache Stampede & Redis Failover](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/02-cache-stampede-redis-failover.md)
