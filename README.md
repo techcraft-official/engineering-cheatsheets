@@ -11,7 +11,7 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 >
 > [Bài tập trên TechCraft Hub · Diễn tập khôi phục PostgreSQL](https://techcraft-official.github.io/awesome-engineering/repo/awesome-postgres/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
-> [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
+> [English · Practice a PostgreSQL point-in-time restore](https://techcraft-official.github.io/awesome-engineering/repo/awesome-postgres/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 
 ## Mẫu thực hành miễn phí · Free templates
 
