@@ -35,6 +35,6 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Danh sách này gợi ý khung câu hỏi khi duyệt PR; chuỗi chuyên sâu đi vào phân tích invariant, biên lỗi đồng thời, đánh đổi thiết kế và tư duy review như Senior Engineer.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap)

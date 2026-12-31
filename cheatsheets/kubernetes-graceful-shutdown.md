@@ -57,6 +57,6 @@ spec:
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Cấu hình trên là khung mẫu tránh rớt request khi deploy; bản chuyên sâu mổ xẻ luồng SIGTERM, EndpointSlice propagation, connection draining và phối hợp probe theo tải thật.
-> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider · mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789)
+> - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
 > - **Tài liệu liên quan trên GitHub:** [Playbook 07 — Graceful Shutdown & Lỗi 502 K8s](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/07-graceful-shutdown-502-k8s.md)

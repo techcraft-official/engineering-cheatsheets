@@ -13,6 +13,11 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 >
 > [English · Engineering exercises](https://techcraft-official.github.io/awesome-engineering/en/?utm_source=github)
 
+## Mẫu thực hành miễn phí · Free templates
+
+- [Phiếu review API](./templates/api-review.md) · [API design review](./templates/api-review.en.md)
+- [Kiểm thử giao diện mobile trước khi chia sẻ](./cheatsheets/mobile-ui.md) · [Mobile UI checklist](./cheatsheets/mobile-ui.en.md)
+
 ## Chọn nhanh Cheat Sheet theo tình huống
 
 ```mermaid
@@ -42,8 +47,8 @@ flowchart TD
 
 > *Cheat sheet giúp tra cứu nhanh khi review PR hoặc trực Production. Để hiểu rõ cơ chế phía sau từng tham số, câu query và quyết định vận hành:*
 
-- **TechCraft Dev Insider (Patreon):** [Backend Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2114789) · [Database Internals (mở miễn phí P01–P05)](https://www.patreon.com/collection/2115129) · [Database Optimization (mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals (xem trước P01 & P02)](https://dub.sh/database-udemy) · [Production Database Design (xem trước P01 & P02)](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Database Optimization](https://www.patreon.com/collection/2555584)
+- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)
 
 Giấy phép: [MIT](./LICENSE)

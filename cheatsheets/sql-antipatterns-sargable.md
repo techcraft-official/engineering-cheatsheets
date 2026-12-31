@@ -40,6 +40,6 @@
 ---
 
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này liệt kê nhanh các mẫu truy vấn dễ làm mất index; bản đầy đủ mổ xẻ lý do Optimizer từ chối index, bài lab đo lường thực tế và cách thiết kế bảng tối ưu từ đầu.
-> - **Đọc chuyên sâu:** [Database Optimization (Dev Insider · mở miễn phí P01–P05, trọn bộ P1–P41)](https://www.patreon.com/collection/2555584)
-> - **Xem giáo trình và học phí:** [Production Database Design (Udemy · xem trước P01 & P02)](https://dub.sh/db-design-udemy)
+> - **Đọc chuyên sâu:** [Database Optimization (Dev Insider)](https://www.patreon.com/collection/2555584)
+> - **Xem giáo trình và học phí:** [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)
 > - **Tài liệu liên quan trên GitHub:** [`database-internals/05-query-planner-and-explain`](https://github.com/techcraft-official/database-internals/blob/main/05-query-planner-and-explain/README.md)
