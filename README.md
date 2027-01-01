@@ -2,11 +2,19 @@
 
 > Bộ tài liệu tra cứu nhanh hằng ngày cho Backend Engineer — tập trung vào các câu lệnh **chỉ đọc an toàn**, checklist phòng ngừa sự cố và quy tắc review PR thực chiến trên Production.
 
-**Ví dụ thực tế** · Giới hạn 100 request/giây trên từng máy chủ. Với 4 máy và tải chia đều, một client có thể gửi tới 400 request/giây. Kiểm tra giới hạn được áp dụng ở đâu trước khi tăng số máy.
+**Ví dụ thực tế** · Transaction nào đang giữ lock? Truy vấn sau liệt kê các phiên đang chờ lock cùng PID chặn chúng. Xem thời gian chờ và tác vụ liên quan trước khi cân nhắc can thiệp.
 
-**Example** · At 100 requests/s per server, one client can reach 400 requests/s across four evenly loaded servers. Check where the limit is enforced before scaling out.
+**Example** · Which transaction is holding a lock? List waiting sessions and their blocking PIDs, then inspect wait times and workloads before intervening.
 
-[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/rate-limit/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets) · [Try the simulation](https://techcraft-official.github.io/playgrounds/rate-limit/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets)
+```sql
+SELECT pid AS waiting_pid, pg_blocking_pids(pid) AS blocking_pids
+FROM pg_stat_activity
+WHERE wait_event_type = 'Lock';
+```
+
+[PostgreSQL · pg_blocking_pids](https://www.postgresql.org/docs/current/functions-info.html)
+
+[Mô phỏng · Giới hạn tốc độ](https://techcraft-official.github.io/playgrounds/rate-limit/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets) · [Simulation · Rate limits](https://techcraft-official.github.io/playgrounds/rate-limit/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets)
 
 Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. Mọi câu SQL chẩn đoán trong repo này đều ưu tiên **an toàn trên Production** (không tự động hủy query hay khóa bảng).
 
