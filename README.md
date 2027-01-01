@@ -13,7 +13,7 @@ Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. M�
 ---
 
 > **Dùng câu truy vấn nào để tìm transaction đang giữ lock?**
-> [Đọc ví dụ miễn phí](./cheatsheets/postgresql-production-queries.md) · [Học tiếp với Database Optimization trên Dev Insider](https://www.patreon.com/collection/2555584)
+> [Đọc ví dụ miễn phí](./cheatsheets/postgresql-production-queries.md)
 >
 > [Bài tập trên TechCraft Hub · Diễn tập khôi phục PostgreSQL](https://techcraft-official.github.io/awesome-engineering/repo/awesome-postgres/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons)
 >
@@ -49,12 +49,25 @@ flowchart TD
 
 ---
 
-## Liên kết hệ sinh thái TechCraft
+## Học tiếp · Further study
 
-> *Cheat sheet giúp tra cứu nhanh khi review PR hoặc trực Production. Để hiểu rõ cơ chế phía sau từng tham số, câu query và quyết định vận hành:*
+Kiểm tra tiến trình giữ lock trước khi tối ưu SQL. *Identify lock holders before tuning the query.*
 
-- **TechCraft Dev Insider (Patreon):** [Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789) · [Backend Internals](https://www.patreon.com/collection/2114789) · [Database Internals](https://www.patreon.com/collection/2115129) · [Database Optimization](https://www.patreon.com/collection/2555584)
-- **Khóa học video trên Udemy:** [Backend Engineering chuẩn Production](https://dub.sh/backend-udemy) · [Database Internals](https://dub.sh/database-udemy) · [Production Database Design](https://dub.sh/db-design-udemy) · [Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+- [Dev Insider · Database Optimization (VI)](https://www.patreon.com/collection/2555584)
+- [Udemy · Database Internals (VI)](https://dub.sh/database-udemy)
+
+<details>
+<summary>Khám phá tài liệu khác · More resources</summary>
+
+- [Dev Insider · Đọc miễn phí bài đầu](https://www.patreon.com/posts/155821288?collection=2114789)
+- [Dev Insider · Backend Internals](https://www.patreon.com/collection/2114789)
+- [Dev Insider · Database Internals](https://www.patreon.com/collection/2115129)
+- [Udemy · Backend Engineering chuẩn Production](https://dub.sh/backend-udemy)
+- [Udemy · Production Database Design](https://dub.sh/db-design-udemy)
+- [Udemy · Payment System · Thiết kế hệ thống thanh toán](https://dub.sh/payment-udemy)
+
+</details>
+
 - **Tài liệu liên quan trên GitHub:** [`backend-engineering-roadmap`](https://github.com/techcraft-official/backend-engineering-roadmap) · [`database-internals`](https://github.com/techcraft-official/database-internals) · [`system-design-visualized`](https://github.com/techcraft-official/system-design-visualized) · [`production-incident-handbook`](https://github.com/techcraft-official/production-incident-handbook) · [`distributed-systems-patterns`](https://github.com/techcraft-official/distributed-systems-patterns)
 
 Giấy phép: [MIT](./LICENSE)
