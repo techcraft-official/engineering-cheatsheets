@@ -57,6 +57,25 @@ flowchart TD
 
 ---
 
+## Tự kiểm chứng · Reproduce the result
+
+Deadlock · Sau khi thống nhất thứ tự lấy khóa, số cạnh chờ trong chu trình giảm từ 2 xuống 0.
+
+Deadlock · Circular wait edges, 2 → 0.
+
+[Chạy 6 lab bằng Python](https://github.com/techcraft-official/production-incident-handbook/tree/main/production-failure-labs) · [Run the six labs](https://github.com/techcraft-official/production-incident-handbook/blob/main/production-failure-labs/README.en.md)
+
+Trong thư mục `production-failure-labs` · From the lab directory
+
+```sh
+python -X utf8 labs.py deadlock --lang vi
+python -X utf8 labs.py deadlock --lang en
+```
+
+Kết quả mô phỏng · Simulated results, not production benchmarks.
+
+[Kiểm tra dead tuples](cheatsheets/postgresql-production-queries.md#dead-tuples) · [Thử VACUUM](https://techcraft-official.github.io/cases/postgresql-vacuum/vi/?utm_source=github&utm_medium=referral&utm_campaign=production-cases) · [Try VACUUM](https://techcraft-official.github.io/cases/postgresql-vacuum/en/?utm_source=github&utm_medium=referral&utm_campaign=production-cases)
+
 ## Học tiếp · Further study
 
 Kiểm tra tiến trình giữ lock trước khi tối ưu SQL. *Identify lock holders before tuning the query.*

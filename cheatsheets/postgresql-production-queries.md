@@ -55,6 +55,8 @@ WHERE state = 'idle in transaction'
 ORDER BY xact_start ASC;
 ```
 
+<a id="dead-tuples"></a>
+
 ## 4. Phát hiện bảng có nhiều Dead Tuples (nguy cơ bloat / trễ Autovacuum)
 
 ```sql
@@ -70,6 +72,10 @@ WHERE n_dead_tup > 10000
 ORDER BY n_dead_tup DESC
 LIMIT 20;
 ```
+
+`n_dead_tup` là ước tính. Ví dụ 50.000 dead tuples và 450.000 live tuples cho tỉ lệ 10% theo số dòng. Không thể suy ra 10% dung lượng sẽ được trả về hệ điều hành. Kiểm tra giao dịch và snapshot cũ trước khi kết luận.
+
+Estimated dead rows are not reclaimable bytes. Check long-running transactions and old snapshots. [Thử mô phỏng](https://techcraft-official.github.io/cases/postgresql-vacuum/vi/?utm_source=github) · [Try the simulation](https://techcraft-official.github.io/cases/postgresql-vacuum/en/?utm_source=github)
 
 ## 5. Tìm Index không được sử dụng (ứng viên rà soát gỡ bỏ)
 
