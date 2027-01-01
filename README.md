@@ -2,6 +2,12 @@
 
 > Bộ tài liệu tra cứu nhanh hằng ngày cho Backend Engineer — tập trung vào các câu lệnh **chỉ đọc an toàn**, checklist phòng ngừa sự cố và quy tắc review PR thực chiến trên Production.
 
+**Ví dụ thực tế** · Giới hạn 100 request/giây trên từng máy chủ. Với 4 máy và tải chia đều, một client có thể gửi tới 400 request/giây. Kiểm tra giới hạn được áp dụng ở đâu trước khi tăng số máy.
+
+**Example** · At 100 requests/s per server, one client can reach 400 requests/s across four evenly loaded servers. Check where the limit is enforced before scaling out.
+
+[Thử mô phỏng](https://techcraft-official.github.io/playgrounds/rate-limit/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets) · [Try the simulation](https://techcraft-official.github.io/playgrounds/rate-limit/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets)
+
 Triết lý của **TechCraft**: `Truth > Virality` · `Production > Theory`. Mọi câu SQL chẩn đoán trong repo này đều ưu tiên **an toàn trên Production** (không tự động hủy query hay khóa bảng).
 
 ---
