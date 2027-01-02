@@ -38,6 +38,8 @@ Nếu LB giữ kết nối rảnh `60s` mà Node.js tự đóng ở giây thứ 
 
 ---
 
+> **Thử trên TechCraft Hub** · [Chia ngân sách timeout](https://techcraft-official.github.io/playgrounds/retry/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_http) · **EN** [Budget a retry](https://techcraft-official.github.io/playgrounds/retry/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_http)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Bảng trên chuẩn hóa mã trạng thái và timeout rút gọn; nội dung chuyên sâu đi kỹ vào hợp đồng API idempotent, retryability và phân bổ deadline xuyên suốt chuỗi microservice.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Payment System (Udemy)](https://dub.sh/payment-udemy) · [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

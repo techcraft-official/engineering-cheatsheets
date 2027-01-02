@@ -37,6 +37,8 @@ Ví dụ: prod:catalog:t102:product:9941:v2
 
 ---
 
+> **Thử trên TechCraft Hub** · [Gộp lượt đọc khi cache hết hạn](https://techcraft-official.github.io/playgrounds/stampede/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_redis) · **EN** [Coalesce cache misses](https://techcraft-official.github.io/playgrounds/stampede/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_redis)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Checklist này giúp rà nhanh rủi ro vận hành Redis; bản đầy đủ phân tích sâu memory fragmentation, hot key isolation, failover consistency và chiến lược phục hồi cache lạnh.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

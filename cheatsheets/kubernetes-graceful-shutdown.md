@@ -56,6 +56,8 @@ spec:
 
 ---
 
+> **Thử trên TechCraft Hub** · [Bớt một máy khi đang có tải](https://techcraft-official.github.io/playgrounds/load-balancer/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_kubernetes) · **EN** [Remove a server under load](https://techcraft-official.github.io/playgrounds/load-balancer/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_kubernetes)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Cấu hình trên là khung mẫu tránh rớt request khi deploy; bản chuyên sâu mổ xẻ luồng SIGTERM, EndpointSlice propagation, connection draining và phối hợp probe theo tải thật.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)

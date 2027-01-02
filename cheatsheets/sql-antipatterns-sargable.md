@@ -39,6 +39,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Ước lượng chi phí đọc index](https://techcraft-official.github.io/playgrounds/index-scan/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_sql) · **EN** [Estimate index read cost](https://techcraft-official.github.io/playgrounds/index-scan/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_sql)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Trang này liệt kê nhanh các mẫu truy vấn dễ làm mất index; bản đầy đủ mổ xẻ lý do Optimizer từ chối index, bài lab đo lường thực tế và cách thiết kế bảng tối ưu từ đầu.
 > - **Đọc chuyên sâu:** [Database Optimization (Dev Insider)](https://www.patreon.com/collection/2555584)
 > - **Xem giáo trình và học phí:** [Production Database Design (Udemy)](https://dub.sh/db-design-udemy)

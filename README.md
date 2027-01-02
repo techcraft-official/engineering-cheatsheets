@@ -12,6 +12,10 @@ FROM pg_stat_activity
 WHERE wait_event_type = 'Lock';
 ```
 
+**Kết quả mẫu / Example** · `303 → {202}` nghĩa là phiên 303 đang đợi 202. Tra tiếp PID 202 để tìm phiên đầu chuỗi. / Session 303 waits on 202. Follow PID 202 to find the head blocker.
+
+[Thử hàng đợi khóa](https://techcraft-official.github.io/playgrounds/migration/vi/?utm_source=github) · [Trace the queue](https://techcraft-official.github.io/playgrounds/migration/en/?utm_source=github) · [Playbook](https://github.com/techcraft-official/production-incident-handbook/blob/main/playbooks/03-zero-downtime-migration-lock.md)
+
 [PostgreSQL · pg_blocking_pids](https://www.postgresql.org/docs/current/functions-info.html)
 
 [Mô phỏng · Giới hạn tốc độ](https://techcraft-official.github.io/playgrounds/rate-limit/vi/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets) · [Simulation · Rate limits](https://techcraft-official.github.io/playgrounds/rate-limit/en/?utm_source=github&utm_medium=referral&utm_campaign=engineering-lessons&utm_content=engineering-cheatsheets)

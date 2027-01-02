@@ -34,6 +34,8 @@
 
 ---
 
+> **Thử trên TechCraft Hub** · [Thử review một thay đổi](https://techcraft-official.github.io/awesome-engineering/repo/eng-practices/vi/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_code) · **EN** [Review a change](https://techcraft-official.github.io/awesome-engineering/repo/eng-practices/en/?utm_source=github&utm_medium=referral&utm_campaign=github-docs&utm_content=sheet_code)
+>
 > **Đi sâu hơn từ chủ đề này (TechCraft):** Danh sách này gợi ý khung câu hỏi khi duyệt PR; chuỗi chuyên sâu đi vào phân tích invariant, biên lỗi đồng thời, đánh đổi thiết kế và tư duy review như Senior Engineer.
 > - **Đọc chuyên sâu:** [Backend Internals (Dev Insider)](https://www.patreon.com/collection/2114789)
 > - **Xem giáo trình và học phí:** [Backend Engineering chuẩn Production (Udemy)](https://dub.sh/backend-udemy)
